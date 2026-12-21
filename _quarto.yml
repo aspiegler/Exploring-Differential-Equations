@@ -6,6 +6,8 @@ book:
   title: "Exploring Differential Equations "
   author: "Adam Spiegler, University of Colorado Denver"
   reader-mode: true
+  cover-image: cover.png
+  cover-image-alt: "Two mass-spring simulations with a displacement versus time plot comparing oscillatory and non-oscillatory responses."
 #  date: "`r Sys.Date()`"
 
   page-footer:
@@ -83,6 +85,7 @@ format:
     theme: cosmo
 #    number-depth: 4
     number-sections: false
+    css: styles.css
 ##  pdf:
 ##    documentclass: scrreprt
 ##    number-sections: false

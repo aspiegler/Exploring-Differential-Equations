@@ -9,7 +9,7 @@ This collection of interactive Jupyter notebooks are intended as a set of activi
 
 ---
 
-These materials are intended as set of activities to experiment and explore differential equations. Each interactive Jupyter notebooks is a "virtual laboratory" where we perform our experiments and summarize the results. The objectives of experimental mathematics are generally to make mathematics <font color="dodgerblue">**more tangible, lively and fun.**</font>
+These materials are intended as set of activities to experiment and explore differential equations. Each interactive Jupyter notebooks is a "virtual laboratory" where we perform our experiments and summarize the results. The objectives of experimental mathematics are generally to make mathematics <font color="#005FCC">**more tangible, lively and fun.**</font>
 
 The intent of introducing Python is not to avoid a deep and rigorous understanding of differential equations and simply use Python to solve differential equations. There are other sources that skim the concepts on the surface and focus on the coding side of things. These materials use Python as an additional tool for further exploring differential equations to gain a deeper insight into modeling with differential equations. Some of the objectives of implementing Python code cells into the materials are to:
 
@@ -19,7 +19,7 @@ The intent of introducing Python is not to avoid a deep and rigorous understandi
 - Explore results to help construct proofs.
 - Confirm analytically derived results.
 - Gain further insight and intuition.
-- <font color="dodgerblue">**Bridge the divide between theory and practice.**</font>
+- <font color="#005FCC">**Bridge the divide between theory and practice.**</font>
 
 
 ## How to Access, Edit and Save Notebooks
