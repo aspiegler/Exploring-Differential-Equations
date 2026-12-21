@@ -10,3 +10,5 @@ __pycache__/
 # quarto files
 /.quarto/
 /_book/
+
+**/*.quarto_ipynb
