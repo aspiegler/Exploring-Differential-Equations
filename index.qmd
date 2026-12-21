@@ -118,11 +118,12 @@ If you have any questions, comments, or suggestions about these materials, pleas
 
 --- 
 
-![Colorado Department of Higher Education](https://cdhe.colorado.gov/sites/highered/files/logo.svg){fig-align="left" width=30% fig-alt="Colorado Department of Higher Education" target="_blank"}<nbsp>
-
-This project was supported by the [Colorado Department of Higher Education (CDHE)](https://cdhe.colorado.gov/){target="_blank"} OER Grant Program. A big thank you to Troy Butler, Jonathon Hirschi, and Dmitry Ostrovskiy for their feedback various contributions to these materials. Lastly, thanks to my students at CU Denver for all the feedback and encouragement in developing these materials!
+![Colorado Department of Higher Education](https://cdhe.colorado.gov/sites/highered/files/logo.svg){fig-align="left" width=30% fig-alt="Colorado Department of Higher Education" target="_blank"} &nbsp;
 
 
+This project was supported by the [Colorado Department of Higher Education (CDHE)](https://cdhe.colorado.gov/){target="_blank"} OER Grant Program. A big thank you to Troy Butler, Jonathon Hirschi, and Dmitry Ostrovskiy for their feedback and various contributions to these materials. Lastly, thanks to my students at CU Denver for all the feedback and encouragement in developing these materials! &nbsp;
+
+The cover design was created with the assistance of ChatGPT using an original simulation figure from the text.
 
 ## Creative Commons License Information
 
